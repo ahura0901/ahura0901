@@ -1,0 +1,9 @@
+- erc20
+0xcf8da555b3E3316CFd613D742E3057e0B3602235
+last tx link
+https://etherscan.io/tx/0x99779dc2b7b370a9a8ecf495950ee772645eab44d4d5f770c7067eb2ff1f800a
+
+- bep20
+0x0613f096734bED3876FCcD90a94874587BA16b2b
+last tx link
+https://bscscan.com/tx/0xde353799c327dc313af8a0e9f77229583bfc79d3dc3aeaab777af6655ab7cea3
